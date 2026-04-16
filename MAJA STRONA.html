@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Dostęp</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        #wynik {
+            margin-top: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Podaj datę (dd.mm.rrrr)</h2>
+<input type="text" id="data" placeholder="np. 28.04.2025">
+<button onclick="sprawdzDate()">Sprawdź</button>
+
+<div id="wynik"></div>
+
+<script>
+function sprawdzDate() {
+    const poprawnaData = "28.04.2025";
+    const wpisanaData = document.getElementById("data").value;
+
+    if (wpisanaData === poprawnaData) {
+        document.getElementById("wynik").innerText = "ZOBACZ SCHOWEK";
+    } else {
+        document.getElementById("wynik").innerText = "Brak dostępu";
+        document.getElementById("wynik").style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
